@@ -1,1 +1,1 @@
-print("Hello EEG!")
+print("Hello EEG and Stroke!")
